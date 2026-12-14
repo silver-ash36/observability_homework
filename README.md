@@ -11,7 +11,7 @@ Practical DevOps Observability training project.
 ## Assignments
 
 - [x] 01 - Observability Concepts
-- [ ] 02 - Tools Overview
+- [x] 02 - Tools Overview
 - [ ] 03 - Prometheus Installation
 - [ ] 04 - Grafana Installation
 - [ ] 05 - Prometheus and Grafana Connection
