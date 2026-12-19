@@ -1,0 +1,6 @@
+prometheus, version 3.13.7 (branch: HEAD, revision: 8d4afb1da02452495817b84b30206c3ef13415e2)
+  build user:       root@c9ca1060c8f9
+  build date:       20261209-14:31:44
+  go version:       go1.26.11
+  platform:         linux/amd64
+  tags:             netgo,builtinassets

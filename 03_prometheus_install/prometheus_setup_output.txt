@@ -1,0 +1,39 @@
+===== PROMETHEUS VERSION =====
+prometheus, version 3.13.7 (branch: HEAD, revision: 8d4afb1da02452495817b84b30206c3ef13415e2)
+  build user:       root@c9ca1060c8f9
+  build date:       20261209-14:31:44
+  go version:       go1.26.11
+  platform:         linux/amd64
+  tags:             netgo,builtinassets
+
+===== SYSTEMD STATUS =====
+● prometheus.service - Prometheus Monitoring System
+     Loaded: loaded (/etc/systemd/system/prometheus.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-12-16 15:26:40 UTC; 18min ago
+ Invocation: 9ec3c3dbff1c43638d47b11ac164fcb4
+   Main PID: 4952 (prometheus)
+      Tasks: 8 (limit: 1888)
+     Memory: 27.9M (peak: 34.3M)
+        CPU: 18.047s
+     CGroup: /system.slice/prometheus.service
+             └─4952 /usr/local/bin/prometheus --config.file=/etc/prometheus/prometheus.yml --storage.tsdb.path=/var/lib/prometheus/ --web.listen-address=127.0.0.1:9090
+
+Dec 16 15:26:41 homelab-01 prometheus[4952]: time=2026-12-16T15:26:41.743Z level=INFO source=head.go:811 msg="Replaying WAL, this may take a while" component=tsdb
+Dec 16 15:26:41 homelab-01 prometheus[4952]: time=2026-12-16T15:26:41.744Z level=INFO source=head.go:906 msg="WAL segment loaded" component=tsdb segment=0 maxSegment=0 duration=344.228µs
+Dec 16 15:26:41 homelab-01 prometheus[4952]: time=2026-12-16T15:26:41.744Z level=INFO source=head.go:943 msg="WAL replay completed" component=tsdb checkpoint_replay_duration=64.831µs wal_replay_duration=410.341µs wbl_replay_duration=198ns chunk_snapshot_load_duration=0s mmap_chunk_replay_duration=2.106µs total_replay_duration=637.953µs
+Dec 16 15:26:41 homelab-01 prometheus[4952]: time=2026-12-16T15:26:41.762Z level=INFO source=main.go:1483 msg="filesystem information" fs_type=EXT4_SUPER_MAGIC
+Dec 16 15:26:41 homelab-01 prometheus[4952]: time=2026-12-16T15:26:41.762Z level=INFO source=main.go:1486 msg="TSDB started"
+Dec 16 15:26:41 homelab-01 prometheus[4952]: time=2026-12-16T15:26:41.763Z level=INFO source=main.go:1684 msg="Loading configuration file" filename=/etc/prometheus/prometheus.yml
+Dec 16 15:26:41 homelab-01 prometheus[4952]: time=2026-12-16T15:26:41.763Z level=INFO source=main.go:1100 msg="TSDB retention updated" duration=15d size=0B percentage=0
+Dec 16 15:26:41 homelab-01 prometheus[4952]: time=2026-12-16T15:26:41.764Z level=INFO source=main.go:1723 msg="Completed loading of configuration file" db_storage=185.753µs remote_storage=3.114µs web_handler=731ns query_engine=1.822µs scrape=436.265µs scrape_sd=55.964µs notify=305.578µs notify_sd=40.878µs rules=2.945µs tracing=7.874µs filename=/etc/prometheus/prometheus.yml totalDuration=1.842914ms
+Dec 16 15:26:41 homelab-01 prometheus[4952]: time=2026-12-16T15:26:41.764Z level=INFO source=main.go:1447 msg="Server is ready to receive web requests."
+Dec 16 15:26:41 homelab-01 prometheus[4952]: time=2026-12-16T15:26:41.765Z level=INFO source=manager.go:211 msg="Starting rule manager..." component="rule manager"
+
+===== HEALTH CHECK =====
+Prometheus Server is Healthy.
+
+===== READY CHECK =====
+Prometheus Server is Ready.
+
+===== TARGETS =====
+{"status":"success","data":{"activeTargets":[{"discoveredLabels":{"__address__":"localhost:9090","__always_scrape_classic_histograms__":"false","__convert_classic_histograms_to_nhcb__":"false","__metrics_path__":"/metrics","__scheme__":"http","__scrape_interval__":"15s","__scrape_native_histograms__":"false","__scrape_timeout__":"10s","app":"prometheus","job":"prometheus"},"labels":{"app":"prometheus","instance":"localhost:9090","job":"prometheus"},"scrapePool":"prometheus","scrapeUrl":"http://localhost:9090/metrics","globalUrl":"http://homelab-01:9090/metrics","lastError":"","lastScrape":"2026-12-16T15:45:07.65000243Z","lastScrapeDuration":0.026301173,"health":"up","scrapeInterval":"15s","scrapeTimeout":"10s"}],"droppedTargets":[],"droppedTargetCounts":{"prometheus":0}}}
