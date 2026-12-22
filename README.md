@@ -12,12 +12,12 @@ Practical DevOps Observability training project.
 
 - [x] 01 - Observability Concepts
 - [x] 02 - Tools Overview
-- [ ] 03 - Prometheus Installation
+- [x] 03 - Prometheus Installation
 - [ ] 04 - Grafana Installation
 - [ ] 05 - Prometheus and Grafana Connection
 - [ ] 06 - Metrics Types
 - [ ] 07 - Grafana Explore
-- [ ] 08 - Node Exporter
+- [x] 08 - Node Exporter
 
 ## Learning Approach
 
