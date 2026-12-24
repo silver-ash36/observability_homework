@@ -1,0 +1,18 @@
+]633;E;echo "=== Docker Compose Status ===";cbaa246c-9d43-4f6e-86c6-b5fa15d644d6]633;C=== Docker Compose Status ===
+NAME         IMAGE                    COMMAND                  SERVICE      CREATED         STATUS         PORTS
+prometheus   prom/prometheus:latest   "/bin/prometheus --c…"   prometheus   2 minutes ago   Up 2 minutes   0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp
+
+=== Prometheus Targets ===
+{"status":"success","data":{"activeTargets":[{"discoveredLabels":{"__address__":"localhost:9090","__always_scrape_classic_histograms__":"false","__convert_classic_histograms_to_nhcb__":"false","__metrics_path__":"/metrics","__scheme__":"http","__scrape_interval__":"15s","__scrape_native_histograms__":"false","__scrape_timeout__":"10s","job":"prometheus"},"labels":{"instance":"localhost:9090","job":"prometheus"},"scrapePool":"prometheus","scrapeUrl":"http://localhost:9090/metrics","globalUrl":"http://ad9afa1e62e3:9090/metrics","lastError":"","lastScrape":"2026-12-24T14:10:36.683199323Z","lastScrapeDuration":0.018810871,"health":"up","scrapeInterval":"15s","scrapeTimeout":"10s"}],"droppedTargets":[],"droppedTargetCounts":{"prometheus":0}}}
+=== Prometheus Logs ===
+
+=== Docker Volumes ===
+DRIVER    VOLUME NAME
+local     02_monitoring_install_docker_1_prometheus_data
+local     06_docker_compose_db-data
+local     15e0579277d5187c4e36af3693d54153cd4943cefb32ee67eeb389099606277e
+local     b554f52c65d87722965c0ada85ca102cd5e942dfd280760137d45dc247e5ae74
+local     backup-test
+local     fullstack-ecommerce-main_postgres_data
+local     my-data
+local     restore-test
