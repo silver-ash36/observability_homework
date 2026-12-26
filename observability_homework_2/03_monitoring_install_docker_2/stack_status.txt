@@ -1,0 +1,28 @@
+MONITORING STACK STATUS
+=======================
+Sat Dec 26 06:15:25 AM UTC 2026
+
+===== CONTAINERS =====
+NAME            IMAGE                       COMMAND                  SERVICE         CREATED          STATUS          PORTS
+grafana         grafana/grafana:latest      "/run.sh"                grafana         13 minutes ago   Up 12 minutes   0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+node_exporter   prom/node-exporter:latest   "/bin/node_exporter …"   node_exporter   13 minutes ago   Up 13 minutes   0.0.0.0:9100->9100/tcp, [::]:9100->9100/tcp
+prometheus      prom/prometheus:latest      "/bin/prometheus --c…"   prometheus      13 minutes ago   Up 13 minutes   0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp
+
+===== NETWORK =====
+8706d04564df   03_monitoring_install_docker_2_monitoring   bridge    local
+
+===== VOLUMES =====
+local     02_monitoring_install_docker_1_prometheus_data
+local     03_monitoring_install_docker_2_grafana_data
+local     03_monitoring_install_docker_2_prometheus_data
+
+===== PROMETHEUS TARGETS =====
+Job: node_exporter | Health: up | Error: 
+Job: prometheus | Health: up | Error: 
+
+===== GRAFANA HEALTH =====
+{
+  "database": "ok",
+  "version": "13.4.1",
+  "commit": "25306c3ca1d6041a9bb335bc5f88594c99587a5f"
+}
