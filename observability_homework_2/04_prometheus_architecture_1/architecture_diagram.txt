@@ -1,0 +1,21 @@
+                 MONITORED LINUX SERVER
+                          |
+                          v
+                    NODE EXPORTER
+                          |
+                    HTTP /metrics
+                          |
+                          v
+                  PROMETHEUS SERVER
+                    /           \
+                   v             v
+                 TSDB        ALERTMANAGER
+                   |
+                   | PromQL API
+                   v
+                 GRAFANA
+                   |
+                   v
+               DASHBOARDS
+
+Prometheus uses the PULL model to scrape exporter endpoints.
