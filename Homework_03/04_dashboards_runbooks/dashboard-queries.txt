@@ -1,0 +1,14 @@
+# Target Availability
+up
+
+# CPU Usage
+rate(process_cpu_seconds_total[5m])
+
+# Memory Usage
+process_resident_memory_bytes
+
+# Active Firing Alerts
+ALERTS{alertstate="firing"}
+
+# Total Number of Down Targets
+sum(up == 0)

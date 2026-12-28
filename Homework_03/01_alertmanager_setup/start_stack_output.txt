@@ -1,0 +1,14 @@
+Starting Prometheus + Alertmanager stack...
+ Container alertmanager  Running
+ Container alerting_prometheus  Running
+Waiting for services...
+Checking containers:
+NAME                  IMAGE                      COMMAND                  SERVICE        CREATED          STATUS          PORTS
+alerting_prometheus   prom/prometheus:latest     "/bin/prometheus --c…"   prometheus     5 minutes ago    Up 5 minutes    0.0.0.0:9091->9090/tcp, [::]:9091->9090/tcp
+alertmanager          prom/alertmanager:latest   "/bin/alertmanager -…"   alertmanager   17 minutes ago   Up 17 minutes   0.0.0.0:9093->9093/tcp, [::]:9093->9093/tcp
+Testing Prometheus endpoint...
+Prometheus Server is Healthy.
+
+Testing Alertmanager endpoint...
+OK
+Stack startup checks completed.

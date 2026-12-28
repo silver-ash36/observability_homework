@@ -1,0 +1,23 @@
+global:
+  resolve_timeout: 5m
+
+route:
+  receiver: stdout-receiver
+  group_by:
+    - alertname
+    - severity
+  group_wait: 10s
+  group_interval: 30s
+  repeat_interval: 4h
+
+  routes:
+    - matchers:
+        - severity="critical"
+      receiver: stdout-receiver
+
+    - matchers:
+        - severity="warning"
+      receiver: stdout-receiver
+
+receivers:
+  - name: stdout-receiver

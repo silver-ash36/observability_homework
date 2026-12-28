@@ -1,0 +1,8 @@
+[ ] Review alert thresholds
+[ ] Validate Prometheus alert rules
+[ ] Validate Alertmanager configuration
+[ ] Test notification destinations
+[ ] Check duplicate alerts
+[ ] Review alert severity labels
+[ ] Update operational runbooks
+[ ] Remove obsolete alert rules

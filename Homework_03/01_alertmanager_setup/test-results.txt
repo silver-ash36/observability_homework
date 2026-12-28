@@ -1,0 +1,27 @@
+# Homework 03 - Alertmanager Setup Test Results
+
+## 1. Configuration Validation
+- Alertmanager configuration: SUCCESS
+- Prometheus configuration: SUCCESS
+- Alert rules loaded: 2
+
+## 2. Services
+- Prometheus: Healthy
+- Alertmanager: Healthy
+- Prometheus to Alertmanager connection: Active
+
+## 3. Target Monitoring
+- prometheus (localhost:9090): UP
+- test_target (192.0.2.1:9100): DOWN
+
+## 4. Alert Test
+- Alert name: PrometheusTargetDown
+- Severity: critical
+- State: FIRING
+- Condition: up == 0
+- For duration: 1 minute
+
+## 5. Result
+The PrometheusTargetDown alert was successfully triggered
+and reached the FIRING state. Prometheus successfully
+detected the unavailable test target.
